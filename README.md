@@ -1,0 +1,2 @@
+# nvimNoviembre
+cofiguracion de neovim 
