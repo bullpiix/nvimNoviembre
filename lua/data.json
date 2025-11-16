@@ -1,0 +1,9 @@
+
+{
+  "cmd1": "cd /home/octopus/Documents/appjava/ejemplo && javac boton.java",
+  "cmd3": "cd /home/octopus/Documents/appjava/ejemplo && java boton",
+ "cmd2": "cd /home/octopus/Documents/sql && sqlcmd -S localhost -U SA -P 'TuContraseña123!' -i bufer.sql"
+
+ 
+ 
+}
